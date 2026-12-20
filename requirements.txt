@@ -1,0 +1,2 @@
+# No third-party runtime dependencies required.
+# verify_digest.py uses the Python >= 3.10 standard library only.

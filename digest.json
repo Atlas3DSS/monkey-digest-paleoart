@@ -1,0 +1,75 @@
+{
+  "schema_version": "monkey-digest-paleoart/v1",
+  "repository": "Atlas3DSS/monkey-digest-paleoart",
+  "created_utc": "2026-12-20",
+  "certifies_zero_unknowns": false,
+  "author_not_auditor": true,
+  "no_claude_axiom0_block": true,
+  "upstream_pvft": {
+    "repository": "Atlas3DSS/paleoart-constraint-audit-pvft",
+    "commit_sha": "f9e4d232199c53656a86b490ac16b743a01749da",
+    "prereg_sha256": "4ff0c9a474c048e8096ee0e3969f985bce79a4e1cb918fb1de2c7964d575e740",
+    "results_sha256": "7104491920e25772c77000c7f01f69da0f2fa11d4e537eb8e85c3d638fa76d77",
+    "gates_passed": 4,
+    "gates_total": 4
+  },
+  "summary_counts": {
+    "layers": 6,
+    "pvft_gates_passed": 4,
+    "pvft_gates_total": 4,
+    "hard_falsification_cases_pa1": 6,
+    "supported_controls_pa1": 8,
+    "mutually_exclusive_conflict_domains_pa2": 5,
+    "conflict_checks_total_pa2": 15,
+    "forced_resolutions": 0,
+    "nullspace_abstention_cases_pa3": 6,
+    "eras_audited_pa4": 4
+  },
+  "layers": [
+    {
+      "id": "L0",
+      "title": "60-Second Plain-English Answer (Paleoart & Mutual Exclusion)",
+      "path": "layers/L0_elevator.md",
+      "sha256": "04dfe9d1c175eec7126b5dbe5d796e022f06336a1b6d3b489c704124d13eaf97"
+    },
+    {
+      "id": "L1",
+      "title": "Crystal Palace Dinosaurs (1854) as Frozen Sparse-Prior Hypotheses",
+      "path": "layers/L1_crystal_palace_1854.md",
+      "sha256": "6b6c55b0759f2709bbe7b1e765da4b77d077b0e95b4fd6698cb841bb30e3899a"
+    },
+    {
+      "id": "L2",
+      "title": "Spinosaurus aegyptiacus Timeline (1915 to 2025 JW Rebirth)",
+      "path": "layers/L2_spinosaurus_timeline.md",
+      "sha256": "14850cf0e53501b036971b399a25e37830be4d200d976c0fda68d699ae212b9d"
+    },
+    {
+      "id": "L3",
+      "title": "Mutually Exclusive [11] Expert Triage Board",
+      "path": "layers/L3_expert_triage_conflicts.md",
+      "sha256": "4f7ff0df486e96c05c560c29f0366853c789d1e10f9102d8ea6b238558a77291"
+    },
+    {
+      "id": "L4",
+      "title": "Quantitative PVFT Audit (PA1-PA4) & Cryptographic Pins",
+      "path": "layers/L4_pvft_quantitative_audit.md",
+      "sha256": "87639e37db87e1c7c5e34fff1717306fbdf1bf8bd08357a61c50133abbd431f5"
+    },
+    {
+      "id": "L5",
+      "title": "Primary Citations, What We Cannot Say & Companion Repositories",
+      "path": "layers/L5_primary_proofs.md",
+      "sha256": "0f861e0bacddc7a058b5e7bae9fc1d1d1275a9f9a3ca29bb02bcebbd72a747cc"
+    }
+  ],
+  "documents": [
+    {
+      "id": "ACK",
+      "title": "Acknowledgements & Epistemic Credit",
+      "path": "ACKNOWLEDGEMENTS.md",
+      "sha256": "5b483353e1d397029f156b62eb0a56c162c0fed7d60bf6a366a6fa5b0bcbc9b7"
+    }
+  ],
+  "sealed_holdouts_exposed": 0
+}

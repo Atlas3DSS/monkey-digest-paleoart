@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "monkey-digest-paleoart"
+version = "1.0.0"
+description = "Six-layer SHA-256 verifiable paleoart digest and offline verifier for Atlas3DSS/monkey-digest-paleoart."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "Atlas 3DSS" }]
+dependencies = []
+
+[project.scripts]
+verify-paleoart-digest = "verify_digest:main"
+
+[tool.setuptools]
+py-modules = ["verify_digest"]
